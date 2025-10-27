@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.util.UUID;
 
 @Entity
+@SuppressWarnings("unused")
 public class Holding {
     @Id
     @Column(name = "holding_id",updatable = false)
@@ -21,6 +22,7 @@ public class Holding {
     private LocalDate purchase_date;
     @Column(name = "price",updatable = false)
     private BigDecimal purchase_price;
+
     @Column(name = "quantity",updatable = false)
     private BigDecimal quantity;
 

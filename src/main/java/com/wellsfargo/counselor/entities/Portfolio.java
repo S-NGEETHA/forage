@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.util.UUID;
 
 @Entity
+@SuppressWarnings("unused")
 public class Portfolio {
     @Id
     @Column(name = "portfolio_id",updatable = false)

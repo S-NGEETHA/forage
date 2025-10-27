@@ -8,6 +8,7 @@ import jakarta.persistence.Table;
 import java.util.UUID;
 @Entity
 @Table(name = "financial_advisor")
+@SuppressWarnings("unused")
 public class FinancialAdvisor {
     @Id
     @Column(name = "advisor_id",updatable = false)
