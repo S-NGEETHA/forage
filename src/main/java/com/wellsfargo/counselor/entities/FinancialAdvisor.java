@@ -1,17 +1,25 @@
 package com.wellsfargo.counselor.entities;
 
+import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 
-import java.time.Instant;
 import java.util.UUID;
 @Entity
-public class FinanccialAdvisor {
+@Table(name = "financial_advisor")
+public class FinancialAdvisor {
+    @Id
+    @Column(name = "advisor_id",updatable = false)
     private UUID advisorId;
+    @Column(name = "advisor_name",updatable = false)
     private String name;
+    @Column(name = "email",updatable = false)
     private String email;
+    @Column(name = "working_hour",updatable = false)
     private int working_hour;
 
-    public FinanccialAdvisor(String name, UUID advisorId, String email, int working_hour) {
+    public FinancialAdvisor(String name, UUID advisorId, String email, int working_hour) {
         this.name = name;
         this.advisorId = advisorId;
         this.email = email;
